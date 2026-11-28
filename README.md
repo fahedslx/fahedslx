@@ -5,6 +5,8 @@ Rust · TypeScript · JavaScript. (before AI)
 
 I build software with a focus on clarity, low coupling, and solutions that stand the test of time. Comfortable working across backend and frontend, prioritizing simple and maintainable architectures.
 
+Main git account: `https://gitlab.com/fahedsl`
+
 ## What I focus on
 - Designing clear and modular APIs.
 - Lightweight frontends with minimal dependencies.
