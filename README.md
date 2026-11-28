@@ -1,7 +1,7 @@
 # Fahed Stanic Loayza
 
 Full stack software developer.  
-Rust · TypeScript · JavaScript.
+Rust · TypeScript · JavaScript. (before AI)
 
 I build software with a focus on clarity, low coupling, and solutions that stand the test of time. Comfortable working across backend and frontend, prioritizing simple and maintainable architectures.
 
